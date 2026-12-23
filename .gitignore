@@ -1,0 +1,8 @@
+node_modules/
+index.html
+*.zip
+__pycache__/
+bogaz-harita/ham/
+.env*
+*.pem
+*.key
